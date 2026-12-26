@@ -1,0 +1,21 @@
+{
+  "name": "thelounge-theme-modus-vivendi",
+  "version": "1.0.0",
+  "description": "High-contrast dark theme for The Lounge, based on Protesilaos' Modus Vivendi palette",
+  "main": "package.json",
+  "keywords": [
+    "thelounge",
+    "thelounge-theme",
+    "modus-vivendi",
+    "modus-themes",
+    "dark",
+    "high-contrast"
+  ],
+  "license": "MIT",
+  "thelounge": {
+    "css": "theme.css",
+    "name": "Modus Vivendi",
+    "type": "theme",
+    "themeColor": "#000000"
+  }
+}
