@@ -68,6 +68,7 @@ docker exec -it thelounge s6-setuidgid abc thelounge install file:/config/thelou
 
 ## Notes
 
+- Compatible with The Lounge v4.5.x (including the LinuxServer image) as well as newer master builds. In v4.5.x the message input background is hardcoded white, so this theme overrides `#form` explicitly.
 - The theme relies on The Lounge's CSS custom properties, but also overrides
   the built-in light-mode hardcoded colors (inputs, menus, code blocks, previews,
   settings cards, etc.).

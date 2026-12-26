@@ -1,6 +1,6 @@
 {
   "name": "thelounge-theme-modus-vivendi",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "High-contrast dark theme for The Lounge, based on Protesilaos' Modus Vivendi palette",
   "main": "package.json",
   "keywords": [

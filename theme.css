@@ -363,7 +363,7 @@ kbd {
 	color: #000000;
 }
 
-.channel_list_loading .text {
+#chat .msg.channel_list_loading .text {
 	color: #b0b0b0;
 }
 
@@ -464,6 +464,7 @@ kbd {
 
 /* Message form */
 #form {
+	background-color: var(--form-bg-color);
 	border-color: #303030;
 	color: var(--body-color);
 }
@@ -566,12 +567,36 @@ form.message-search input {
 }
 
 #settings .setting-card .feedback.error,
-#settings .error {
+#settings .error,
+#settings #change-password .error {
 	color: #ff5f59;
 }
 
-#settings .setting-card .feedback.success {
+#settings .setting-card .feedback.success,
+#settings #change-password .success {
 	color: #44bc44;
+}
+
+/* Older The Lounge settings sync panel (v4.5.x) */
+#settings .settings-sync-panel {
+	background-color: #12154a;
+	color: #c6daff;
+}
+
+#settings .settings-sync-panel .btn {
+	color: #79a8ff;
+	border-color: #79a8ff;
+}
+
+#settings .settings-sync-panel .btn:hover,
+#settings .settings-sync-panel .btn:focus {
+	background-color: #79a8ff;
+	color: #000000;
+}
+
+#settings .settings-sync-panel .btn:active,
+#settings .settings-sync-panel .btn:focus {
+	box-shadow: 0 0 0 3px rgb(121 168 255 / 55%);
 }
 
 @media screen and (max-width: 480px) {
